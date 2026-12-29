@@ -44,11 +44,11 @@ Fehler oder Wünsche gerne [hier melden](https://github.com/Ape-on-a-train/schlu
 
 ## Datenschutz
 
-Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, CardCorpus, die Pokémon TCG API, Frankfurter und GitHub ab. Die Preise von TCGCSV kommen als Datei über GitHub. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
+Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, CardCorpus, die Pokémon TCG API, CardDex, Frankfurter und GitHub ab. Packfotos in der Set-Ansicht kommen von CardDex. Die Preise von TCGCSV kommen als Datei über GitHub. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Datenquellen
 
-Kartendaten und Preise: [TCGdex](https://tcgdex.dev/). Preise: [Cardmarket](https://www.cardmarket.com/), [TCGplayer](https://www.tcgplayer.com/), zusätzliche Preise von TCGplayer über [TCGCSV](https://tcgcsv.com/). Weitere Karten, Bilder und japanische Namen: [CardCorpus](https://www.cardcorpus.com/) (Daten [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) und [Pokémon TCG API](https://pokemontcg.io/). Kartendatenbank: [GitHub](https://github.com/Ape-on-a-train/pokescan-daten). Wechselkurse: [Frankfurter](https://frankfurter.dev/). Texterkennung: [Google ML Kit](https://developers.google.com/ml-kit/android-data-disclosure).
+Kartendaten und Preise: [TCGdex](https://tcgdex.dev/). Packfotos in der Set-Ansicht: [CardDex](https://carddex.dev/) (Data by CardDex). Preise: [Cardmarket](https://www.cardmarket.com/), [TCGplayer](https://www.tcgplayer.com/), zusätzliche Preise von TCGplayer über [TCGCSV](https://tcgcsv.com/). Weitere Karten, Bilder und japanische Namen: [CardCorpus](https://www.cardcorpus.com/) (Daten [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) und [Pokémon TCG API](https://pokemontcg.io/). Kartendatenbank: [GitHub](https://github.com/Ape-on-a-train/pokescan-daten). Wechselkurse: [Frankfurter](https://frankfurter.dev/). Texterkennung: [Google ML Kit](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Fan-Projekt
 
@@ -100,7 +100,7 @@ Please [report problems or ideas here](https://github.com/Ape-on-a-train/schlumm
 
 ## Privacy
 
-Photos are analysed on your phone and are never stored or uploaded. The app contacts TCGdex, CardCorpus, the Pokémon TCG API, Frankfurter and GitHub for card data, images, prices and exchange rates. TCGCSV prices are delivered as a file via GitHub. These services see your IP address. Text recognition uses Google ML Kit, which [may send technical usage data to Google](https://developers.google.com/ml-kit/android-data-disclosure).
+Photos are analysed on your phone and are never stored or uploaded. The app contacts TCGdex, CardCorpus, the Pokémon TCG API, CardDex, Frankfurter and GitHub for card data, images, prices and exchange rates. Booster pack photos in the set view come from CardDex. TCGCSV prices are delivered as a file via GitHub. These services see your IP address. Text recognition uses Google ML Kit, which [may send technical usage data to Google](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Fan project
 
@@ -108,4 +108,4 @@ Schlummiscanner is an unofficial, free fan project. It is not affiliated with, e
 
 ## Credits
 
-Card data and prices: [TCGdex](https://tcgdex.dev/). Prices: [Cardmarket](https://www.cardmarket.com/), [TCGplayer](https://www.tcgplayer.com/), additional prices from TCGplayer via [TCGCSV](https://tcgcsv.com/). Additional cards, images and Japanese card names: [CardCorpus](https://www.cardcorpus.com/) (data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names merged into the card database) and [Pokémon TCG API](https://pokemontcg.io/). Card database: [GitHub](https://github.com/Ape-on-a-train/pokescan-daten). Exchange rates: [Frankfurter](https://frankfurter.dev/). Built with [OpenCV](https://opencv.org/) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit, Coil and [libavif](https://github.com/AOMediaCodec/libavif).
+Card data and prices: [TCGdex](https://tcgdex.dev/). Booster pack photos in the set view: [CardDex](https://carddex.dev/) (Data by CardDex). Prices: [Cardmarket](https://www.cardmarket.com/), [TCGplayer](https://www.tcgplayer.com/), additional prices from TCGplayer via [TCGCSV](https://tcgcsv.com/). Additional cards, images and Japanese card names: [CardCorpus](https://www.cardcorpus.com/) (data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names merged into the card database) and [Pokémon TCG API](https://pokemontcg.io/). Card database: [GitHub](https://github.com/Ape-on-a-train/pokescan-daten). Exchange rates: [Frankfurter](https://frankfurter.dev/). Built with [OpenCV](https://opencv.org/) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit, Coil and [libavif](https://github.com/AOMediaCodec/libavif).
