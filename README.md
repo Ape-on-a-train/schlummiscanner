@@ -6,7 +6,7 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 
 **[App herunterladen (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)** · [English](#english)
 
-[Version 1.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8) ist die empfohlene Version: mehr japanische Karten und Promos, Ton ab einem Kartenwert und ein neuer Hauptbildschirm. Die Bilder zeigen 1.8. [Version 1.8a](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8a) ist eine Vorabversion mit identischen Funktionen.
+[Version 1.8a](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8a) ist die empfohlene Standardversion: mehr japanische Karten und Promos, Ton ab einem Kartenwert und ein neuer Hauptbildschirm. Die Bilder zeigen 1.8. [Version 1.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8) ist der frühere Stand mit identischen Funktionen.
 
 <p align="center">
   <img src="bilder/scannen-de.png" width="260" alt="Scan-Ansicht">
@@ -62,7 +62,7 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 
 **[Download the app (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)**
 
-[Version 1.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8) is the recommended version: more Japanese cards and promos, a sound above a card value and a new main screen. The screenshots show 1.8. [Version 1.8a](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8a) is a pre-release with identical features.
+[Version 1.8a](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8a) is the recommended standard version: more Japanese cards and promos, a sound above a card value and a new main screen. The screenshots show 1.8. [Version 1.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8) is the earlier release with identical features.
 
 <p align="center">
   <img src="bilder/scan-en.png" width="260" alt="Scan view">
