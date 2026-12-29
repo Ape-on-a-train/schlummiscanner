@@ -46,6 +46,10 @@ Fehler oder Wünsche gerne [hier melden](https://github.com/Ape-on-a-train/schlu
 
 Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, CardCorpus, die Pokémon TCG API, Frankfurter und GitHub ab. Die Preise von TCGCSV kommen als Datei über GitHub. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
 
+## Datenquellen
+
+Kartendaten und Preise: [TCGdex](https://tcgdex.dev/). Preise: [Cardmarket](https://www.cardmarket.com/), [TCGplayer](https://www.tcgplayer.com/), zusätzliche Preise von TCGplayer über [TCGCSV](https://tcgcsv.com/). Weitere Karten, Bilder und japanische Namen: [CardCorpus](https://www.cardcorpus.com/) (Daten [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) und [Pokémon TCG API](https://pokemontcg.io/). Kartendatenbank: [GitHub](https://github.com/Ape-on-a-train/pokescan-daten). Wechselkurse: [Frankfurter](https://frankfurter.dev/). Texterkennung: [Google ML Kit](https://developers.google.com/ml-kit/android-data-disclosure).
+
 ## Fan-Projekt
 
 Schlummiscanner ist ein inoffizielles, kostenloses Fan-Projekt. Es steht in keiner Verbindung zu Nintendo, The Pokémon Company, Creatures Inc. oder GAME FREAK inc. und wird von ihnen weder unterstützt noch genehmigt. Pokémon, Kartennamen und Kartenbilder gehören ihren jeweiligen Rechteinhabern. Die App ist nicht zum Verkauf bestimmt.
@@ -104,4 +108,4 @@ Schlummiscanner is an unofficial, free fan project. It is not affiliated with, e
 
 ## Credits
 
-Card data and prices: [TCGdex](https://tcgdex.dev). Additional prices: TCGplayer via [TCGCSV](https://tcgcsv.com). Additional cards, images and Japanese card names: [CardCorpus](https://www.cardcorpus.com) (data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names merged into the card database) and [Pokémon TCG API](https://pokemontcg.io). Exchange rates: [Frankfurter](https://frankfurter.dev). Built with [OpenCV](https://opencv.org) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit, Coil and [libavif](https://github.com/AOMediaCodec/libavif).
+Card data and prices: [TCGdex](https://tcgdex.dev/). Prices: [Cardmarket](https://www.cardmarket.com/), [TCGplayer](https://www.tcgplayer.com/), additional prices from TCGplayer via [TCGCSV](https://tcgcsv.com/). Additional cards, images and Japanese card names: [CardCorpus](https://www.cardcorpus.com/) (data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names merged into the card database) and [Pokémon TCG API](https://pokemontcg.io/). Card database: [GitHub](https://github.com/Ape-on-a-train/pokescan-daten). Exchange rates: [Frankfurter](https://frankfurter.dev/). Built with [OpenCV](https://opencv.org/) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit, Coil and [libavif](https://github.com/AOMediaCodec/libavif).
