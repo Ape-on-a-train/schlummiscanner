@@ -1,0 +1,97 @@
+<p align="center"><img src="bilder/logo.png" width="140" alt="Schlummi, eine schlafende Eule mit Schlafmütze"></p>
+
+# Schlummiscanner
+
+Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne Werbung und ohne Konto.
+
+**[App herunterladen (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)** · [English](#english)
+
+<p align="center">
+  <img src="bilder/scannen-de.png" width="260" alt="Scan-Ansicht">
+  <img src="bilder/optionen-de.png" width="260" alt="Optionen">
+</p>
+
+## Was die App kann
+
+- Erkennt deutsche, englische und japanische Karten an Bild, Name und Nummer
+- Zeigt Preise von Cardmarket und TCGplayer, wahlweise in Euro oder US-Dollar
+- Fragt nach, wenn dasselbe Bild in mehreren Sets erschienen ist
+- Sortiert gescannte Karten in Ordner und schreibt dazu eine Textliste
+- Oberfläche auf Deutsch und Englisch
+
+## Installieren
+
+Nötig ist ein Handy mit Android 7.0 oder neuer und 64-Bit-ARM-Prozessor.
+
+1. Auf dem Handy die [neueste Version](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest) öffnen und die Datei mit der Endung `.apk` laden.
+2. Die Datei öffnen. Fragt Android nach, dem Browser das Installieren unbekannter Apps erlauben.
+3. App starten und den Kamerazugriff erlauben.
+
+Neue Versionen einfach darüber installieren, der Verlauf bleibt erhalten. Neue Karten-Sets kommen in der App über „Optionen“ und „Kartendatenbank aktualisieren“.
+
+## Gut zu wissen
+
+- Preise sind Richtwerte und nicht nach Sprache oder Zustand der Karte getrennt.
+- Spiegelungen und sehr unruhige Untergründe stören die Erkennung.
+- Für manche Karten, vor allem japanische, gibt es kein Vorschaubild.
+
+Fehler oder Wünsche gerne [hier melden](https://github.com/Ape-on-a-train/schlummiscanner/issues).
+
+## Datenschutz
+
+Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, die Pokémon TCG API, Frankfurter und GitHub ab. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
+
+## Fan-Projekt
+
+Schlummiscanner ist ein inoffizielles, kostenloses Fan-Projekt. Es steht in keiner Verbindung zu Nintendo, The Pokémon Company, Creatures Inc. oder GAME FREAK inc. und wird von ihnen weder unterstützt noch genehmigt. Pokémon, Kartennamen und Kartenbilder gehören ihren jeweiligen Rechteinhabern. Die App ist nicht zum Verkauf bestimmt.
+
+---
+
+# English
+
+Recognise Pokémon cards with your phone camera and look up prices. Free, no ads, no account.
+
+**[Download the app (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)**
+
+<p align="center">
+  <img src="bilder/scan-en.png" width="260" alt="Scan view">
+  <img src="bilder/options-en.png" width="260" alt="Options">
+</p>
+
+## Features
+
+- Recognises German, English and Japanese cards by artwork, name and number
+- Shows Cardmarket and TCGplayer prices in euros or US dollars
+- Asks you when the same artwork appeared in several sets
+- Sorts scanned cards into folders and writes a text list
+- Interface in English and German
+
+## Install
+
+You need Android 7.0 or later and a 64-bit ARM phone.
+
+1. On your phone, open the [latest release](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest) and download the `.apk` file.
+2. Open the file. If Android asks, allow your browser to install unknown apps.
+3. Start the app and allow camera access.
+
+Install new versions over the old one to keep your history. To get new card sets, use "Options" and "Update card database" in the app.
+
+## Good to know
+
+- Prices are estimates and don't take card language or condition into account.
+- Glare and very busy backgrounds make recognition harder.
+- Some cards, mostly Japanese ones, have no preview image.
+
+Please [report problems or ideas here](https://github.com/Ape-on-a-train/schlummiscanner/issues).
+
+## Privacy
+
+Photos are analysed on your phone and are never stored or uploaded. The app contacts TCGdex, the Pokémon TCG API, Frankfurter and GitHub for card data, images, prices and exchange rates. These services see your IP address. Text recognition uses Google ML Kit, which [may send technical usage data to Google](https://developers.google.com/ml-kit/android-data-disclosure).
+
+## Fan project
+
+Schlummiscanner is an unofficial, free fan project. It is not affiliated with, endorsed or approved by Nintendo, The Pokémon Company, Creatures Inc. or GAME FREAK inc. Pokémon, card names and card images belong to their respective owners. The app is not for sale.
+
+## Credits
+
+Card data and prices: [TCGdex](https://tcgdex.dev). Additional images: [Pokémon TCG API](https://pokemontcg.io). Exchange rates: [Frankfurter](https://frankfurter.dev). Built with [OpenCV](https://opencv.org) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit and Coil.
