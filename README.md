@@ -6,7 +6,7 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 
 **[App herunterladen (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)** · [English](#english)
 
-[Version 1.8a](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8a) ist die empfohlene Standardversion: mehr japanische Karten und Promos, Ton ab einem Kartenwert und ein neuer Hauptbildschirm. Die Bilder zeigen 1.8. [Version 1.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8) ist der frühere Stand mit identischen Funktionen.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) ist die aktuelle Standardversion: Sammlung mit farbigen Bindern und Decks, Set-Ansicht mit Packfotos sowie korrigierte Set-Logos und -Symbole. Die Bilder zeigen noch 1.8.
 
 <p align="center">
   <img src="bilder/scannen-de.png" width="260" alt="Scan-Ansicht">
@@ -19,6 +19,8 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 - Zeigt Preise von Cardmarket und TCGplayer, wahlweise in Euro oder US-Dollar
 - Fragt nach, wenn dasselbe Bild in mehreren Sets erschienen ist
 - Sortiert gescannte Karten in Ordner und schreibt dazu eine Textliste
+- Verwaltet die Sammlung in farbigen Bindern, Master-Sets und Decks; Binder und Decks lassen sich als TXT oder CSV exportieren
+- Zeigt in der Set-Ansicht Logo, Symbol und echte Booster-Packfotos
 - Spielt auf Wunsch einen Ton, wenn eine Karte mehr wert ist als ein einstellbarer Betrag
 - Oberfläche auf Deutsch und Englisch
 
@@ -62,7 +64,7 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 
 **[Download the app (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)**
 
-[Version 1.8a](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8a) is the recommended standard version: more Japanese cards and promos, a sound above a card value and a new main screen. The screenshots show 1.8. [Version 1.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8) is the earlier release with identical features.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) is the current standard version: a collection with coloured binders and decks, a set view with pack photos, and fixed set logos and symbols. The screenshots still show 1.8.
 
 <p align="center">
   <img src="bilder/scan-en.png" width="260" alt="Scan view">
@@ -75,6 +77,8 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 - Shows Cardmarket and TCGplayer prices in euros or US dollars
 - Asks you when the same artwork appeared in several sets
 - Sorts scanned cards into folders and writes a text list
+- Manages the collection in coloured binders, master sets and decks; binders and decks can be exported as TXT or CSV
+- Shows the set logo, symbol and real booster pack photos in the set view
 - Can play a sound when a card is worth more than a limit you set
 - Interface in English and German
 
