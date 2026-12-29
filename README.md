@@ -32,14 +32,15 @@ Neue Versionen einfach darüber installieren, der Verlauf bleibt erhalten. Neue 
 ## Gut zu wissen
 
 - Preise sind Richtwerte und nicht nach Sprache oder Zustand der Karte getrennt.
-- Spiegelungen und sehr unruhige Untergründe stören die Erkennung.
-- Für manche Karten, vor allem japanische, gibt es kein Vorschaubild.
+- Spiegelungen und sehr unruhige Untergründe können die Erkennung stören. Ein schlichter Untergrund hilft.
+- Holokarten: Blitz aus, Licht von der Seite und die Karte vor dem Scan leicht kippen. Die App rechnet wandernden Glanz heraus.
+- Für einzelne Karten gibt es kein Vorschaubild.
 
 Fehler oder Wünsche gerne [hier melden](https://github.com/Ape-on-a-train/schlummiscanner/issues).
 
 ## Datenschutz
 
-Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, die Pokémon TCG API, Frankfurter und GitHub ab. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
+Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, CardCorpus, die Pokémon TCG API, Frankfurter und GitHub ab. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Fan-Projekt
 
@@ -79,14 +80,15 @@ Install new versions over the old one to keep your history. To get new card sets
 ## Good to know
 
 - Prices are estimates and don't take card language or condition into account.
-- Glare and very busy backgrounds make recognition harder.
-- Some cards, mostly Japanese ones, have no preview image.
+- Glare and very busy backgrounds can make recognition harder. A plain surface helps.
+- Holo cards: turn off the flash, use light from the side and tilt the card slightly before scanning. The app removes moving glare.
+- A few cards have no preview image.
 
 Please [report problems or ideas here](https://github.com/Ape-on-a-train/schlummiscanner/issues).
 
 ## Privacy
 
-Photos are analysed on your phone and are never stored or uploaded. The app contacts TCGdex, the Pokémon TCG API, Frankfurter and GitHub for card data, images, prices and exchange rates. These services see your IP address. Text recognition uses Google ML Kit, which [may send technical usage data to Google](https://developers.google.com/ml-kit/android-data-disclosure).
+Photos are analysed on your phone and are never stored or uploaded. The app contacts TCGdex, CardCorpus, the Pokémon TCG API, Frankfurter and GitHub for card data, images, prices and exchange rates. These services see your IP address. Text recognition uses Google ML Kit, which [may send technical usage data to Google](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Fan project
 
@@ -94,4 +96,4 @@ Schlummiscanner is an unofficial, free fan project. It is not affiliated with, e
 
 ## Credits
 
-Card data and prices: [TCGdex](https://tcgdex.dev). Additional images: [Pokémon TCG API](https://pokemontcg.io). Exchange rates: [Frankfurter](https://frankfurter.dev). Built with [OpenCV](https://opencv.org) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit and Coil.
+Card data and prices: [TCGdex](https://tcgdex.dev). Additional images and Japanese card names: [CardCorpus](https://www.cardcorpus.com) (data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names merged into the card database) and [Pokémon TCG API](https://pokemontcg.io). Exchange rates: [Frankfurter](https://frankfurter.dev). Built with [OpenCV](https://opencv.org) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit, Coil and [libavif](https://github.com/AOMediaCodec/libavif).
