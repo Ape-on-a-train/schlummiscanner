@@ -6,6 +6,8 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 
 **[App herunterladen (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)** · [English](#english)
 
+[Version 1.8 zum Testen](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8): mehr japanische Karten und Promos, Ton ab einem Kartenwert und ein neuer Hauptbildschirm. Die Bilder zeigen schon 1.8.
+
 <p align="center">
   <img src="bilder/scannen-de.png" width="260" alt="Scan-Ansicht">
   <img src="bilder/optionen-de.png" width="260" alt="Optionen">
@@ -17,6 +19,7 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 - Zeigt Preise von Cardmarket und TCGplayer, wahlweise in Euro oder US-Dollar
 - Fragt nach, wenn dasselbe Bild in mehreren Sets erschienen ist
 - Sortiert gescannte Karten in Ordner und schreibt dazu eine Textliste
+- Spielt auf Wunsch einen Ton, wenn eine Karte mehr wert ist als ein einstellbarer Betrag
 - Oberfläche auf Deutsch und Englisch
 
 ## Installieren
@@ -31,6 +34,7 @@ Neue Versionen einfach darüber installieren, der Verlauf bleibt erhalten. Neue 
 
 ## Gut zu wissen
 
+- Preise mancher japanischer Karten und Promos stammen nur vom US-Markt (TCGplayer) und werden umgerechnet.
 - Preise sind Richtwerte und nicht nach Sprache oder Zustand der Karte getrennt.
 - Spiegelungen und sehr unruhige Untergründe können die Erkennung stören. Ein schlichter Untergrund hilft.
 - Holokarten: Blitz aus, Licht von der Seite und die Karte vor dem Scan leicht kippen. Die App rechnet wandernden Glanz heraus.
@@ -40,7 +44,7 @@ Fehler oder Wünsche gerne [hier melden](https://github.com/Ape-on-a-train/schlu
 
 ## Datenschutz
 
-Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, CardCorpus, die Pokémon TCG API, Frankfurter und GitHub ab. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
+Fotos werden auf dem Handy ausgewertet und nicht gespeichert oder hochgeladen. Für Kartendaten, Bilder, Preise und Wechselkurse fragt die App TCGdex, CardCorpus, die Pokémon TCG API, Frankfurter und GitHub ab. Die Preise von TCGCSV kommen als Datei über GitHub. Diese Dienste sehen dabei die IP-Adresse. Die Texterkennung stammt von Google ML Kit und [kann technische Nutzungsdaten an Google senden](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Fan-Projekt
 
@@ -54,6 +58,8 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 
 **[Download the app (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)**
 
+[Test version 1.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.8): more Japanese cards and promos, a sound above a card value and a new main screen. The screenshots already show 1.8.
+
 <p align="center">
   <img src="bilder/scan-en.png" width="260" alt="Scan view">
   <img src="bilder/options-en.png" width="260" alt="Options">
@@ -65,6 +71,7 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 - Shows Cardmarket and TCGplayer prices in euros or US dollars
 - Asks you when the same artwork appeared in several sets
 - Sorts scanned cards into folders and writes a text list
+- Can play a sound when a card is worth more than a limit you set
 - Interface in English and German
 
 ## Install
@@ -79,6 +86,7 @@ Install new versions over the old one to keep your history. To get new card sets
 
 ## Good to know
 
+- Prices of some Japanese cards and promos come from the US market only (TCGplayer).
 - Prices are estimates and don't take card language or condition into account.
 - Glare and very busy backgrounds can make recognition harder. A plain surface helps.
 - Holo cards: turn off the flash, use light from the side and tilt the card slightly before scanning. The app removes moving glare.
@@ -88,7 +96,7 @@ Please [report problems or ideas here](https://github.com/Ape-on-a-train/schlumm
 
 ## Privacy
 
-Photos are analysed on your phone and are never stored or uploaded. The app contacts TCGdex, CardCorpus, the Pokémon TCG API, Frankfurter and GitHub for card data, images, prices and exchange rates. These services see your IP address. Text recognition uses Google ML Kit, which [may send technical usage data to Google](https://developers.google.com/ml-kit/android-data-disclosure).
+Photos are analysed on your phone and are never stored or uploaded. The app contacts TCGdex, CardCorpus, the Pokémon TCG API, Frankfurter and GitHub for card data, images, prices and exchange rates. TCGCSV prices are delivered as a file via GitHub. These services see your IP address. Text recognition uses Google ML Kit, which [may send technical usage data to Google](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Fan project
 
@@ -96,4 +104,4 @@ Schlummiscanner is an unofficial, free fan project. It is not affiliated with, e
 
 ## Credits
 
-Card data and prices: [TCGdex](https://tcgdex.dev). Additional images and Japanese card names: [CardCorpus](https://www.cardcorpus.com) (data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names merged into the card database) and [Pokémon TCG API](https://pokemontcg.io). Exchange rates: [Frankfurter](https://frankfurter.dev). Built with [OpenCV](https://opencv.org) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit, Coil and [libavif](https://github.com/AOMediaCodec/libavif).
+Card data and prices: [TCGdex](https://tcgdex.dev). Additional prices: TCGplayer via [TCGCSV](https://tcgcsv.com). Additional cards, images and Japanese card names: [CardCorpus](https://www.cardcorpus.com) (data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names merged into the card database) and [Pokémon TCG API](https://pokemontcg.io). Exchange rates: [Frankfurter](https://frankfurter.dev). Built with [OpenCV](https://opencv.org) (Apache 2.0), [ML Kit](https://developers.google.com/ml-kit), CameraX, Jetpack Compose, OkHttp, Retrofit, Coil and [libavif](https://github.com/AOMediaCodec/libavif).
