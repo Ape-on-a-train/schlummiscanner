@@ -6,7 +6,7 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 
 **[App herunterladen (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)** · [English](#english)
 
-[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) ist die aktuelle Standardversion: Sammlung mit farbigen Bindern und Decks, Set-Ansicht mit Packfotos sowie korrigierte Set-Logos und -Symbole. [Version 1.9.9-beta3](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta3) ist die aktuelle Vorabversion mit Deckabgleich für Reprints und andere Artworks, Deckanalyse mit Farbstatistik, verbessertem Pokémon-Live-Import und -Export sowie den Funktionen aus 1.9.9-beta2. Die Bilder zeigen noch 1.8.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) ist die aktuelle Standardversion: Sammlung mit farbigen Bindern und Decks, Set-Ansicht mit Packfotos sowie korrigierte Set-Logos und -Symbole. [Version 1.9.9-beta4](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta4) ist die aktuelle Vorabversion mit Binder-Import, wählbarem Deck-Vorschaubild und Kartentext, Sicherung im gemeinsamen Ordner, feinerer Deckanalyse, Binder-Vollbild mit Seitenwischen und Zoom sowie dem Bestätigen fehlender Binderplätze. Die Bilder zeigen noch 1.8.
 
 <p align="center">
   <img src="bilder/scannen-de.png" width="260" alt="Scan-Ansicht">
@@ -19,7 +19,10 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 - Zeigt Preise von Cardmarket und TCGplayer, wahlweise in Euro oder US-Dollar
 - Fragt nach, wenn dasselbe Bild in mehreren Sets erschienen ist
 - Sortiert gescannte Karten in Ordner und schreibt dazu eine Textliste
-- Verwaltet die Sammlung in farbigen Bindern, Master-Sets und Decks; Binder und Decks lassen sich als TXT oder CSV exportieren
+- Verwaltet die Sammlung in farbigen Bindern, Master-Sets und Decks; Binder und Decks lassen sich als TXT oder CSV exportieren, Binder zusätzlich aus TXT-/CSV-Exporten und PTCGL-Decklisten importieren
+- Markiert fehlende Plätze in Set- und Master-Bindern per Tipp als vorhanden
+- Zeigt Binder als Vollbild mit 3x3-Taschen und Seitenwischen; einzelne Karten lassen sich zoomen und im Querformat lesen
+- Zeigt für Decks ein wählbares Vorschaubild, Kartentexte und eine feinere Deckanalyse; eine Sicherung wird als `Schlummiscanner-Backup.json` im gemeinsamen Ordner abgelegt
 - Zeigt in der Set-Ansicht Logo, Symbol und echte Booster-Packfotos
 - Spielt auf Wunsch einen Ton, wenn eine Karte mehr wert ist als ein einstellbarer Betrag
 - Oberfläche auf Deutsch und Englisch
@@ -64,7 +67,7 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 
 **[Download the app (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)**
 
-[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) is the current standard version: a collection with coloured binders and decks, a set view with pack photos, and fixed set logos and symbols. [Version 1.9.9-beta3](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta3) is the current pre-release with deck matching for reprints and other artworks, a deck breakdown with colour statistics, improved Pokémon Live import and export, and the features from 1.9.9-beta2. The screenshots still show 1.8.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) is the current standard version: a collection with coloured binders and decks, a set view with pack photos, and fixed set logos and symbols. [Version 1.9.9-beta4](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta4) is the current pre-release with binder import, chosen deck covers and card text, shared-folder backup, more detailed deck analysis, a full-screen binder with page swiping and zoom, and one-tap confirmation of missing binder slots. The screenshots still show 1.8.
 
 <p align="center">
   <img src="bilder/scan-en.png" width="260" alt="Scan view">
@@ -77,7 +80,10 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 - Shows Cardmarket and TCGplayer prices in euros or US dollars
 - Asks you when the same artwork appeared in several sets
 - Sorts scanned cards into folders and writes a text list
-- Manages the collection in coloured binders, master sets and decks; binders and decks can be exported as TXT or CSV
+- Manages the collection in coloured binders, master sets and decks; binders and decks can be exported as TXT or CSV, and binders can also be imported from TXT and CSV exports and PTCGL deck lists
+- Marks missing slots in set and master binders as present with a tap
+- Shows binders full-screen with 3x3 pockets and page swiping; cards can be zoomed and read in landscape
+- Offers chosen deck covers, readable card text and a more detailed deck analysis; backups are stored as `Schlummiscanner-Backup.json` in the shared folder
 - Shows the set logo, symbol and real booster pack photos in the set view
 - Can play a sound when a card is worth more than a limit you set
 - Interface in English and German
