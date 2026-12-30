@@ -6,7 +6,7 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 
 **[App herunterladen (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)** · [English](#english)
 
-[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) ist die aktuelle Standardversion: Sammlung mit farbigen Bindern und Decks, Set-Ansicht mit Packfotos sowie korrigierte Set-Logos und -Symbole. Die Bilder zeigen noch 1.8.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) ist die aktuelle Standardversion: Sammlung mit farbigen Bindern und Decks, Set-Ansicht mit Packfotos sowie korrigierte Set-Logos und -Symbole. [Version 1.9.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.8) ist eine Vorabversion mit überarbeiteter Oberfläche, Mehrfachauswahl und Verschieben von Karten zwischen Bindern, Decks und Verlauf. Die Bilder zeigen noch 1.8.
 
 <p align="center">
   <img src="bilder/scannen-de.png" width="260" alt="Scan-Ansicht">
@@ -64,7 +64,7 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 
 **[Download the app (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)**
 
-[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) is the current standard version: a collection with coloured binders and decks, a set view with pack photos, and fixed set logos and symbols. The screenshots still show 1.8.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) is the current standard version: a collection with coloured binders and decks, a set view with pack photos, and fixed set logos and symbols. [Version 1.9.8](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.8) is a pre-release with a revised interface, multi-selection and moving cards between binders, decks and history. The screenshots still show 1.8.
 
 <p align="center">
   <img src="bilder/scan-en.png" width="260" alt="Scan view">
