@@ -6,7 +6,7 @@ Pokémon-Karten mit der Handykamera erkennen und Preise ansehen. Kostenlos, ohne
 
 **[App herunterladen (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)** · [English](#english)
 
-[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) ist die aktuelle Standardversion: Sammlung mit farbigen Bindern und Decks, Set-Ansicht mit Packfotos sowie korrigierte Set-Logos und -Symbole. [Version 1.9.9-beta2](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta2) ist die aktuelle Vorabversion mit überarbeiteter Oberfläche, Stückzahl und Finish pro Scan, Decks als Scan-Ziel, Decklisten-Import, Turnierlisten-Export und Prüfung der Standard-Legalität. Die Bilder zeigen noch 1.8.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) ist die aktuelle Standardversion: Sammlung mit farbigen Bindern und Decks, Set-Ansicht mit Packfotos sowie korrigierte Set-Logos und -Symbole. [Version 1.9.9-beta3](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta3) ist die aktuelle Vorabversion mit Deckabgleich für Reprints und andere Artworks, Deckanalyse mit Farbstatistik, verbessertem Pokémon-Live-Import und -Export sowie den Funktionen aus 1.9.9-beta2. Die Bilder zeigen noch 1.8.
 
 <p align="center">
   <img src="bilder/scannen-de.png" width="260" alt="Scan-Ansicht">
@@ -64,7 +64,7 @@ Recognise Pokémon cards with your phone camera and look up prices. Free, no ads
 
 **[Download the app (APK)](https://github.com/Ape-on-a-train/schlummiscanner/releases/latest)**
 
-[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) is the current standard version: a collection with coloured binders and decks, a set view with pack photos, and fixed set logos and symbols. [Version 1.9.9-beta2](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta2) is the current pre-release with a revised interface, per-scan quantity and finish, decks as scan targets, deck list import, tournament list export and a Standard legality check. The screenshots still show 1.8.
+[Version 1.9.6](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.6) is the current standard version: a collection with coloured binders and decks, a set view with pack photos, and fixed set logos and symbols. [Version 1.9.9-beta3](https://github.com/Ape-on-a-train/schlummiscanner/releases/tag/v1.9.9-beta3) is the current pre-release with deck matching for reprints and other artworks, a deck breakdown with colour statistics, improved Pokémon Live import and export, and the features from 1.9.9-beta2. The screenshots still show 1.8.
 
 <p align="center">
   <img src="bilder/scan-en.png" width="260" alt="Scan view">
